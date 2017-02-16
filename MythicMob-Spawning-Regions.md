@@ -1,10 +1,10 @@
 # Overview
 
-This file contains all abbreviation definitions for the associated region groups.
+This file documents all WorldGuard regions that spawn MythicMobs, and categorizes clusters of regions that associate with a certain landmark of the map.
 
 # Spawning Areas
 
-Spawning areas contain a cluster of regions that associate with a landmark on the map. Most of the cluster's center regions are areas in which the more difficult mobs will spawn in. In addition, there are spawning areas that encompass large sections of the map for the purpose of generic _global_ spawns.
+Each spawning area contains an ID used to denote information regarding the area. Most areas use the ID to denote difficulty, descending i.e. NP0 would spawn the most difficult mobs in all NP* regions.
 
 ## North Pass (NP*)
 All regions surrounding the western mountain town Northpass. Most regions are building interiors and surrounding outskirts. This area will be the first area players encounter zombies.
