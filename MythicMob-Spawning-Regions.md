@@ -16,8 +16,7 @@ All regions surrounding the main university campus. With this spawn area borderi
 All regions surrounding the airport, borderlining with college regions and western mountains. The inner Airport regions should contain some of the most powerful mobs in the game.
 
 ## City (CITY*)
-All regions surrounding the airport, borderlining with college regions and western mountains. The inner Airport regions should contain some of the most powerful mobs in the game.
-
+Most regions east of the river that splits between the outer city and the train station. The most difficult section of the area is south-east of the city, known as the area farthest away from the forest and mountains. City regions with a farther distance from the south-east region should decline in difficulty.
 
 # Spawning Region 
 
