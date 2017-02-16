@@ -1,3 +1,4 @@
+# Overview
 
 This file contains all abbreviation definitions for the associated region groups.
 
@@ -33,68 +34,68 @@ Spawning areas contain a cluster of regions that associate with a landmark on th
 - remote_northpass_house1..4
 
 
-College Spawn Groups
+## College
   Entried are ordered by most difficult, descending.
 
-C0:
+### C0
 - college_campus
 - college_power
-C1:
+### C1
 - college_suburbs
 - city_suburbs
 - ski_resort
 - city_canterwood
-C2:
+### C2
 - city_hill
-C3:
+### C3
 - city_woods
 - ski_woods
 - city_slopes
 
 
-Airport Spawn Groups
+## Airport
   Entries are ordered by most difficult, descending.
 
-A0:
+### A0
 - airport
 - airport_old
 - airport_runway
 
-A1:
+### A1
 - airport_coast_road
 
-A2:
+### A2
 - airport_woods
 - airport_mtns
 - airport_runway_mtns
 
 
-City Spawn Groups
+## City
   Groups are ordered by most difficult (T0, T1, ...).
   Entries are ordered north to south descending.
 
-C0:
+### C0
 - city_base_auditorium
 - city_base_waterfront
 - city_base_stadium
-C1:
+### C1
 - city_base_zoo
 - city_base_inner1
 - city_base_inner2
 - city_base_hotels
-C2:
+### C2
 - city_base_museum
 - city_park_outskirt
 - city_park_district
-C3:
+### C3
 - city_old
 - city_bank
 - city_orig
 - city_minetech
-C4:
+### C4
 - city_edge
 - city_mall
-C5:
+### C5
 - city_edge
 - city_historic
 - city_loading_dock
