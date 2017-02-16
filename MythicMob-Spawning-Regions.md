@@ -6,14 +6,17 @@ This file contains all abbreviation definitions for the associated region groups
 
 Spawning areas contain a cluster of regions that associate with a landmark on the map. Most of the cluster's center regions are areas in which the more difficult mobs will spawn in. In addition, there are spawning areas that encompass large sections of the map for the purpose of generic _global_ spawns.
 
-## North Pass (N*)
-  All regions surrounding the western mountain town Northpass.
-  Most regions are building interiors and surrounding outskirts.
-  This area will be the first area players encounter zombies.
+## North Pass (NP*)
+All regions surrounding the western mountain town Northpass. Most regions are building interiors and surrounding outskirts. This area will be the first area players encounter zombies.
 
-## Airport (A*)
-  All regions surrounding the airport, borderlining with college regions and
-  western mountains.
+## University (UNI*)
+All regions surrounding the main university campus. With this spawn area bordering the Airport (one of the hardest areas in the game), difficult mobs will spawn here, though not nearly as powerful as Airport spawns.
+
+## Airport (AIR*)
+All regions surrounding the airport, borderlining with college regions and western mountains. The inner Airport regions should contain some of the most powerful mobs in the game.
+
+## City (CITY*)
+All regions surrounding the airport, borderlining with college regions and western mountains. The inner Airport regions should contain some of the most powerful mobs in the game.
 
 
 # Spawning Region 
@@ -21,7 +24,7 @@ Spawning areas contain a cluster of regions that associate with a landmark on th
 ## North Pass
   Entries are ordered by most difficult, descending.
 
-### N0
+### NP0
 - remote_northpass_gas
 - remote_northpass_lodge
 - remote_northpass_church
@@ -29,29 +32,29 @@ Spawning areas contain a cluster of regions that associate with a landmark on th
 - remote_dam
 - remote_dam_walk
 
-### N1
+### NP1
 - remote_northpass_cabin1 (near N0)
 - remote_northpass_cabin2..8
 - remote_northpass_house1..4
 
 
-## College
-  Entried are ordered by most difficult, descending.
+## University
+Entries are ordered by most difficult, descending.
 
-### C0
+### UNI0
 - college_campus
 - college_power
 
-### C1
+### UNI1
 - college_suburbs
 - city_suburbs
 - ski_resort
 - city_canterwood
 
-### C2
+### UNI2
 - city_hill
 
-### C3
+### UNI3
 - city_woods
 - ski_woods
 - city_slopes
@@ -60,15 +63,15 @@ Spawning areas contain a cluster of regions that associate with a landmark on th
 ## Airport
   Entries are ordered by most difficult, descending.
 
-### A0
+### AIR0
 - airport
 - airport_old
 - airport_runway
 
-### A1
+### AIR1
 - airport_coast_road
 
-### A2
+### AIR2
 - airport_woods
 - airport_mtns
 - airport_runway_mtns
@@ -78,33 +81,33 @@ Spawning areas contain a cluster of regions that associate with a landmark on th
   Groups are ordered by most difficult (T0, T1, ...).
   Entries are ordered north to south descending.
 
-### C0
+### CITY0
 - city_base_auditorium
 - city_base_waterfront
 - city_base_stadium
 
-### C1
+### CITY1
 - city_base_zoo
 - city_base_inner1
 - city_base_inner2
 - city_base_hotels
 
-### C2
+### CITY2
 - city_base_museum
 - city_park_outskirt
 - city_park_district
 
-### C3
+### CITY3
 - city_old
 - city_bank
 - city_orig
 - city_minetech
 
-### C4
+### CITY4
 - city_edge
 - city_mall
 
-### C5
+### CITY5
 - city_edge
 - city_historic
 - city_loading_dock
