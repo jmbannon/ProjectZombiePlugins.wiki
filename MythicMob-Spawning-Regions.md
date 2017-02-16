@@ -28,6 +28,7 @@ Spawning areas contain a cluster of regions that associate with a landmark on th
 - remote_northpass_riverhouse
 - remote_dam
 - remote_dam_walk
+
 ### N1
 - remote_northpass_cabin1 (near N0)
 - remote_northpass_cabin2..8
@@ -40,13 +41,16 @@ Spawning areas contain a cluster of regions that associate with a landmark on th
 ### C0
 - college_campus
 - college_power
+
 ### C1
 - college_suburbs
 - city_suburbs
 - ski_resort
 - city_canterwood
+
 ### C2
 - city_hill
+
 ### C3
 - city_woods
 - ski_woods
@@ -78,23 +82,28 @@ Spawning areas contain a cluster of regions that associate with a landmark on th
 - city_base_auditorium
 - city_base_waterfront
 - city_base_stadium
+
 ### C1
 - city_base_zoo
 - city_base_inner1
 - city_base_inner2
 - city_base_hotels
+
 ### C2
 - city_base_museum
 - city_park_outskirt
 - city_park_district
+
 ### C3
 - city_old
 - city_bank
 - city_orig
 - city_minetech
+
 ### C4
 - city_edge
 - city_mall
+
 ### C5
 - city_edge
 - city_historic
