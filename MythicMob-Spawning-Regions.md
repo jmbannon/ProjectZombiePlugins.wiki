@@ -107,18 +107,16 @@ For every spawn point you add, you must add it to this wiki under the region nam
 ## University
 Entries are ordered by most difficult, descending.
 
-### UNI0
-- college_campus
-- college_power
-
-### UNI1
-- college_suburbs
-- city_suburbs
-- ski_resort
-- city_canterwood
-
-### UNI2
-- city_hill
+- UNI0
+  - college_campus
+  - college_power
+- UNI1
+  - college_suburbs
+  - city_suburbs
+  - ski_resort
+  - city_canterwood
+- UNI2
+  - city_hill
 
 ### UNI3
 - city_slopes
