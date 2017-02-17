@@ -18,13 +18,27 @@ All regions surrounding the airport, borderlining with college regions and weste
 ## City (CITY*)
 Most regions east of the river that splits between the outer city and the train station. The most difficult section of the area is south-east of the city, known as the area farthest away from the forest and mountains. City regions with a farther distance from the south-east region should decline in difficulty.
 
-# Spawning Region 
+# Adding Spawn Points
+## Naming Convention
+All spawn point names should be in the form of
+```xml
+<n*>_<region_name>_<descriptor>
+```
+Where
+- **n*** Spawn area ID the region it belongs to
+- **region_name** Name of the region the spawn point resides in. If there are overlapping regions, choose the most suiting region for the spawner i.e. city_mall over city_base
+- **descriptor** At most two words that describe the area of the spawner in underscored format.
+## Documentation
+For every spawn point you add, you must specify the spawn point name as an entry to the region name
+
+# Spawn Areas/Points 
 
 ## North Pass
-  Entries are ordered by most difficult, descending.
+  Region names are ordered by most difficult, descending.
 
 ### NP0
 - remote_northpass_gas
+    - np0__remote_northpass_gas__1
 - remote_northpass_lodge
 - remote_northpass_church
 - remote_northpass_riverhouse
@@ -110,12 +124,3 @@ Entries are ordered by most difficult, descending.
 - city_edge
 - city_historic
 - city_loading_dock
-
-# Adding Spawn Points
-## Naming Convention
-All spawn point names should be in the form of
-```xml
-<n*>_<region_name>_<descriptor>
-```
-
-For every spawn point you add, you must specify add the name. If there are overlapping Spawn Areas, 
