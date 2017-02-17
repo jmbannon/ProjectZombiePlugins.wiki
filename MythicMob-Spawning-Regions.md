@@ -48,6 +48,9 @@ All regions surrounding the airport, borderlining with college regions and weste
 ## City (CITY*)
 Most regions east of the river that splits between the outer city and the train station. The most difficult section of the area is south-east of the city, known as the area farthest away from the forest and mountains. City regions with a farther distance from the south-east region should decline in difficulty.
 
+## Remote (R*)
+Remote regions are areas that contain enough forest to sustain wildlife, ranging from rabbits to bears. Most of these regions are fairly large and reside west of the map.
+
 # Adding Spawn Points
 ## Naming Convention
 All spawn point names should be in the form of
@@ -109,8 +112,6 @@ Entries are ordered by most difficult, descending.
 - city_hill
 
 ### UNI3
-- city_woods
-- ski_woods
 - city_slopes
 
 
@@ -126,8 +127,6 @@ Entries are ordered by most difficult, descending.
 - airport_coast_road
 
 ### AIR2
-- airport_woods
-- airport_mtns
 - airport_runway_mtns
 
 
@@ -165,3 +164,33 @@ Entries are ordered by most difficult, descending.
 - city_edge
 - city_historic
 - city_loading_dock
+
+
+## Remote
+This is the most unique spawn area of them all. Remote represents all regions that would ever contain animal spawns. It is named Remote because these regions are situated far from the main centers of population. Entries are ordered by most remote from populated zombie areas.
+
+### R0
+- remote_wild
+
+### R1
+- remote_outskirts
+
+### R2
+- remote_cross
+
+### R3
+- remote_rural
+
+### R4
+- airport_mtns
+- city_satellites
+
+### R5
+- airport_woods
+- city_slopes
+- city_coal
+
+### R6
+- college_woods
+- ski_woods
+- city_woods
