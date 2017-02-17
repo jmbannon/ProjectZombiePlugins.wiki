@@ -10,32 +10,10 @@
   * [Documentation](#documentation)
 - [Spawn Areas/Points](#spawn-areas-points)
   * [North Pass](#north-pass)
-    + [NP0](#np0)
-    + [NP1](#np1)
   * [University](#university)
-    + [UNI0](#uni0)
-    + [UNI1](#uni1)
-    + [UNI2](#uni2)
-    + [UNI3](#uni3)
   * [Airport](#airport)
-    + [AIR0](#air0)
-    + [AIR1](#air1)
-    + [AIR2](#air2)
   * [City](#city)
-    + [CITY0](#city0)
-    + [CITY1](#city1)
-    + [CITY2](#city2)
-    + [CITY3](#city3)
-    + [CITY4](#city4)
-    + [CITY5](#city5)
   * [Remote](#remote)
-    + [R0](#r0)
-    + [R1](#r1)
-    + [R2](#r2)
-    + [R3](#r3)
-    + [R4](#r4)
-    + [R5](#r5)
-    + [R6](#r6)
 
 # Overview
 
@@ -89,20 +67,18 @@ For every spawn point you add, you must add it to this wiki under the region nam
 ## North Pass
   Region names are ordered by most difficult, descending.
 
-### NP0
-- remote_northpass_gas
-    - np0__remote_northpass_gas__1
-- remote_northpass_lodge
-- remote_northpass_church
-- remote_northpass_riverhouse
-- remote_dam
-- remote_dam_walk
-
-### NP1
-- remote_northpass_cabin1 (near N0)
-- remote_northpass_cabin2..8
-- remote_northpass_house1..4
-
+- NP0
+  - remote_northpass_gas
+      - np0__remote_northpass_gas__1
+  - remote_northpass_lodge
+  - remote_northpass_church
+  - remote_northpass_riverhouse
+  - remote_dam
+  - remote_dam_walk
+- NP1
+  - remote_northpass_cabin1 (near N0)
+  - remote_northpass_cabin2..8
+  - remote_northpass_house1..4
 
 ## University
 Entries are ordered by most difficult, descending.
@@ -117,87 +93,71 @@ Entries are ordered by most difficult, descending.
   - city_canterwood
 - UNI2
   - city_hill
-
-### UNI3
-- city_slopes
+- UNI3
+  - city_slopes
 
 
 ## Airport
   Entries are ordered by most difficult, descending.
 
-### AIR0
-- airport
-- airport_old
-- airport_runway
-
-### AIR1
-- airport_coast_road
-
-### AIR2
-- airport_runway_mtns
-
+- AIR0
+  - airport
+  - airport_old
+  - airport_runway
+- AIR1
+  - airport_coast_road
+- AIR2
+  - airport_runway_mtns
 
 ## City
   Groups are ordered by most difficult (T0, T1, ...).
   Entries are ordered north to south descending.
 
-### CITY0
-- city_base_auditorium
-- city_base_waterfront
-- city_base_stadium
-
-### CITY1
-- city_base_zoo
-- city_base_inner1
-- city_base_inner2
-- city_base_hotels
-
-### CITY2
-- city_base_museum
-- city_park_outskirt
-- city_park_district
-
-### CITY3
-- city_old
-- city_bank
-- city_orig
-- city_minetech
-
-### CITY4
-- city_edge
-- city_mall
-
-### CITY5
-- city_edge
-- city_historic
-- city_loading_dock
-
+- CITY0
+  - city_base_auditorium
+  - city_base_waterfront
+  - city_base_stadium
+- CITY1
+  - city_base_zoo
+  - city_base_inner1
+  - city_base_inner2
+  - city_base_hotels
+- CITY2
+  - city_base_museum
+  - city_park_outskirt
+  - city_park_district
+- CITY3
+  - city_old
+  - city_bank
+  - city_orig
+  - city_minetech
+- CITY4
+  - city_edge
+  - city_mall
+- CITY5
+  - city_edge
+  - city_historic
+  - city_loading_dock
 
 ## Remote
 This is the most unique spawn area of them all. Remote represents all regions that would ever contain animal spawns. It is named Remote because these regions are situated far from the main centers of population. Entries are ordered by most remote from populated zombie areas.
 
-### R0
-- remote_wild
-
-### R1
-- remote_outskirts
-
-### R2
-- remote_cross
-
-### R3
-- remote_rural
-
-### R4
-- airport_mtns
-- city_satellites
-
-### R5
-- airport_woods
-- city_slopes
-- city_coal
-
-### R6
-- college_woods
-- ski_woods
-- city_woods
+- R0
+  - remote_wild
+- R1
+  - remote_outskirts
+- R2
+  - remote_cross
+- R3
+  - remote_rural
+- R4
+  - airport_mtns
+  - city_satellites
+- R5
+  - airport_woods
+  - city_slopes
+  - city_coal
+- R6
+  - college_woods
+  - ski_woods
+  - city_woods
