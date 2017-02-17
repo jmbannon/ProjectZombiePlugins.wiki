@@ -111,3 +111,9 @@ Entries are ordered by most difficult, descending.
 - city_historic
 - city_loading_dock
 
+# Adding Spawn Points
+## Naming Convention
+All spawn point names should be in the form of
+    <n*>_<region_name>_<descriptor>
+
+For every spawn point you add, you must specify add the name. If there are overlapping Spawn Areas, 
