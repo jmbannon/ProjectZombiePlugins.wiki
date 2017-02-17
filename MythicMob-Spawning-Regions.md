@@ -25,12 +25,15 @@ All spawn point names should be in the form of
 <n*>_<region_name>_<descriptor>
 ```
 Where
-- **n*** Spawn area ID of the spawn point.
-- **region_name** Name of the region the spawn point resides in. If there are overlapping regions, choose the most suiting region for the spawner i.e. choose city_mall over city_base
-- **descriptor** At most two words that describe the location of the spawner in underscored format.
-  - If there is a single spawn point within a region and the region name describes your spawn point location, leave the descriptor blank i.e. np0__remote_northpass_cabin1 .
-  - If there are multiple spawn points in a single region and the region name describes the spawn point location, use the descriptor as an incrementing counter for number of spawn points i.e. np0__remote_northpass_gas__1, np0__remote_northpass_gas__2 to represent two spawn points in the North Pass gas station.
-  - If there are multiple spawn points in the same region or skyscraper, append a unique number at the end of the descriptor i.e. city1__city_base_hotels__hilton1, city1__city_base_hotels__hilton2_1, city1__city_base_hotels__hilton2_2 to represent a spawn point in the Hilton Hotel 1st floor and two spawn points in the Hilton Hotel 2nd floor.
+- **n*** 
+  - Spawn area ID of the spawn point.
+- **region_name**
+  - Name of the region the spawn point resides in. If there are overlapping regions, choose the most suiting region for the spawner i.e. choose city_mall over city_base
+- **descriptor**
+  - At most two words that describe the location of the spawner in underscored format.
+    - If there is a single spawn point within a region and the region name describes your spawn point location, leave the descriptor blank i.e. np0__remote_northpass_cabin1 .
+    - If there are multiple spawn points in a single region and the region name describes the spawn point location, use the descriptor as an incrementing counter for number of spawn points i.e. np0__remote_northpass_gas__1, np0__remote_northpass_gas__2 to represent two spawn points in the North Pass gas station.
+    - If there are multiple spawn points in the same region or skyscraper, append a unique number at the end of the descriptor i.e. city1__city_base_hotels__hilton1, city1__city_base_hotels__hilton2_1, city1__city_base_hotels__hilton2_2 to represent a spawn point in the Hilton Hotel 1st floor and two spawn points in the Hilton Hotel 2nd floor.
 
 ## Documentation
 For every spawn point you add, you must add it to this wiki under the region name it belongs to.
