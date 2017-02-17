@@ -36,7 +36,7 @@ All regions surrounding the airport, borderlining with college regions and weste
 Most regions east of the river that splits between the outer city and the train station. The most difficult section of the area is south-east of the city, known as the area farthest away from the forest and mountains. City regions with a farther distance from the south-east region should decline in difficulty.
 
 ## Remote (R*)
-Remote regions are areas that contain enough forest to sustain wildlife, ranging from rabbits to bears. Most of these regions are fairly large and reside west of the map.
+This is the most unique spawn area of them all. Remote represents all regions that would ever contain animal spawns. It is named Remote because these regions are situated far from the main centers of population. Entries are ordered by most remote from populated zombie areas.
 
 # Adding Spawn Points
 ## Naming Convention
@@ -140,7 +140,7 @@ Entries are ordered by most difficult, descending.
   - city_loading_dock
 
 ## Remote
-This is the most unique spawn area of them all. Remote represents all regions that would ever contain animal spawns. It is named Remote because these regions are situated far from the main centers of population. Entries are ordered by most remote from populated zombie areas.
+Ordered by furthest distance away from the city, descending, thus harboring more wildlife.
 
 - R0
   - remote_wild
