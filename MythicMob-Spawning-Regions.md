@@ -4,6 +4,7 @@
   * [University (UNI*)](#university--uni--)
   * [Airport (AIR*)](#airport--air--)
   * [City (CITY*)](#city--city--)
+  * [Remote (R*)](#remote--r--)
 - [Adding Spawn Points](#adding-spawn-points)
   * [Naming Convention](#naming-convention)
   * [Documentation](#documentation)
@@ -27,6 +28,14 @@
     + [CITY3](#city3)
     + [CITY4](#city4)
     + [CITY5](#city5)
+  * [Remote](#remote)
+    + [R0](#r0)
+    + [R1](#r1)
+    + [R2](#r2)
+    + [R3](#r3)
+    + [R4](#r4)
+    + [R5](#r5)
+    + [R6](#r6)
 
 # Overview
 
