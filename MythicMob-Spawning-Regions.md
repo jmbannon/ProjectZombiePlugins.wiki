@@ -52,7 +52,7 @@ Most regions east of the river that splits between the outer city and the train 
 ## Naming Convention
 All spawn point names should be in the form of
 ```xml
-<n*>_<region_name>_<descriptor>
+<n*>__<region_name>__<descriptor>
 ```
 Where
 - **n*** 
