@@ -1,5 +1,15 @@
-
 # MythicMobs List
+- [AnimalsBears](#animalsbears)
+- [AnimalsPrey](#animalsprey)
+- [AnimalsWolves](#animalswolves)
+- [HumanPrey](#humanprey)
+- [MobsMetro](#mobsmetro)
+- [MobsMilitary](#mobsmilitary)
+- [ZombiesAggro](#zombiesaggro)
+- [ZombiesAggroClimbers](#zombiesaggroclimbers)
+- [ZombiesAggroStray](#zombiesaggrostray)
+- [ZombiesEvolved](#zombiesevolved)
+- [ZombiesNeutral](#zombiesneutral)
 ## AnimalsBears
 - AlphaBear
 - MotherBear
