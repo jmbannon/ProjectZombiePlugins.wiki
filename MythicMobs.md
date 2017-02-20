@@ -1,4 +1,3 @@
-- [MythicMobs List](#mythicmobs-list)
   * [AnimalsBears](#animalsbears)
     + [AlphaBear](#alphabear)
     + [MotherBear](#motherbear)
