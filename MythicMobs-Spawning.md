@@ -38,6 +38,9 @@ Most regions east of the river that splits between the outer city and the train 
 This is the most unique spawn area of them all. Remote represents all regions that would ever contain animal spawns. It is named Remote because these regions are situated far from the main centers of population. Entries are ordered by most remote from populated zombie areas.
 
 # Adding Spawn Points
+
+For every spawn point you add, you must add it to this wiki under the region name it belongs to.
+
 ## Naming Convention
 All spawn point names should be in the form of
 ```xml
@@ -57,9 +60,6 @@ Where
     - If there are multiple spawn points in the same region or skyscraper, append a unique number at the end of the descriptor.
       - i.e. city1__city_base_hotels__hilton1 to represent a spawn point in the Hilton Hotel, 1st floor.
       - i.e. city1__city_base_hotels__hilton2_1, city1__city_base_hotels__hilton2_2 to represent two spawn points in the Hilton Hotel, 2nd floor.
-
-## Documentation
-For every spawn point you add, you must add it to this wiki under the region name it belongs to.
 
 # Spawn Areas/Points 
 
