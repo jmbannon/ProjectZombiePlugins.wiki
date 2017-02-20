@@ -1,1 +1,1 @@
-Welcome to the ProjectZombiePlugins wiki!
+Welcome to the Project Zombie GitHub repository.
