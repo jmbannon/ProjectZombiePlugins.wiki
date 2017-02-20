@@ -1,4 +1,7 @@
-- [Overview](#overview)
+# Overview
+
+This file documents all WorldGuard regions that spawn MythicMobs, and categorizes clusters of regions that associate with a certain landmark of the map.
+
 - [Spawning Areas](#spawning-areas)
   * [North Pass (NP*)](#north-pass--np--)
   * [University (UNI*)](#university--uni--)
@@ -14,10 +17,6 @@
   * [Airport](#airport)
   * [City](#city)
   * [Remote](#remote)
-
-# Overview
-
-This file documents all WorldGuard regions that spawn MythicMobs, and categorizes clusters of regions that associate with a certain landmark of the map.
 
 # Spawning Areas
 
