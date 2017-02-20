@@ -61,38 +61,38 @@
 
 # MythicMobs List
 ## AnimalsBears
-### AlphaBear
-### MotherBear
-### AdultBear
-### BabyBear
-### RadiationAdultBear
-### RadiationBabyBear
+- AlphaBear
+- MotherBear
+- AdultBear
+- BabyBear
+- RadiationAdultBear
+- RadiationBabyBear
 
 ## AnimalsPrey
-### MotherRabbit
-### AdultRabbit
-### BabyRabbit
+- MotherRabbit
+- AdultRabbit
+- BabyRabbit
 
 ## AnimalsWolves
-### AlphaWolf
-### MotherWolf
-### AdultWolf
-### BabyWolf
+- AlphaWolf
+- MotherWolf
+- AdultWolf
+- BabyWolf
 
 ## HumanPrey
-### HopelessCitizen
+- HopelessCitizen
 
 ## MobsMetro
 
 ## MobsMilitary
-### CleanserBroken
-### Cleanser
-### Grunt
-### Soldier
-### ArmoredSoldier
-### ArmoredSergeant
-### Commander
-### General
+- CleanserBroken
+- Cleanser
+- Grunt
+- Soldier
+- ArmoredSoldier
+- ArmoredSergeant
+- Commander
+- General
 
 ## ZombiesAggro
 ### BasicAggro
