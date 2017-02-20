@@ -2,3 +2,7 @@
 ## AnimalsBears
 ### AlphaBear
 ### MotherBear
+### AdultBear
+### BabyBear
+### RadiationAdultBear
+### RadiationBabyBear
