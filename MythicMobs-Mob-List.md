@@ -1,4 +1,6 @@
 # MythicMobs List
+We use invisible ArmorStand mobs with skills to summon actual mobs to manage [conditions](http://www.mythicmobs.net/manual/doku.php/conditions/start). 
+
 - [AnimalsBears](#animalsbears)
 - [AnimalsPrey](#animalsprey)
 - [AnimalsWolves](#animalswolves)
