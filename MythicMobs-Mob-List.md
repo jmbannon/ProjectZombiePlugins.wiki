@@ -1,18 +1,21 @@
 # MythicMobs List
-We use invisible ArmorStand mobs with skills to summon actual mobs to manage [conditions](http://www.mythicmobs.net/manual/doku.php/conditions/start). 
+There are two main categories of MythicMobs that we use: actual MythicMobs and Spawners. Spawners are invisible ArmorStand mobs with skills to summon actual mobs to manage [spawning conditions](http://www.mythicmobs.net/manual/doku.php/conditions/start).
 
-- [AnimalsBears](#animalsbears)
-- [AnimalsPrey](#animalsprey)
-- [AnimalsWolves](#animalswolves)
-- [HumanPrey](#humanprey)
-- [MobsMetro](#mobsmetro)
-- [MobsMilitary](#mobsmilitary)
-- [ZombiesAggro](#zombiesaggro)
-- [ZombiesAggroClimbers](#zombiesaggroclimbers)
-- [ZombiesAggroStray](#zombiesaggrostray)
-- [ZombiesEvolved](#zombiesevolved)
-- [ZombiesNeutral](#zombiesneutral)
+- [Mobs](#mobs)
+  * [AnimalsBears](#animalsbears)
+  * [AnimalsPrey](#animalsprey)
+  * [AnimalsWolves](#animalswolves)
+  * [HumanPrey](#humanprey)
+  * [MobsMetro](#mobsmetro)
+  * [MobsMilitary](#mobsmilitary)
+  * [ZombiesAggro](#zombiesaggro)
+  * [ZombiesAggroClimbers](#zombiesaggroclimbers)
+  * [ZombiesAggroStray](#zombiesaggrostray)
+  * [ZombiesEvolved](#zombiesevolved)
+  * [ZombiesNeutral](#zombiesneutral)
+- [Spawners](#spawners)
 
+# Mobs
 ## AnimalsBears
 - AlphaBear
 - MotherBear
@@ -83,3 +86,5 @@ We use invisible ArmorStand mobs with skills to summon actual mobs to manage [co
 ## ZombiesNeutral
 - AimlessNeutral
 - AimlessNeutralChild
+
+# Spawners
