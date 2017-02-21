@@ -81,7 +81,7 @@ Hostile iron golems that attack everything besides military mobs.
 - Cleanser
 
 ## MilitaryZombies
-Hostile zombies that attack everything besides other zombies and cleansers.
+Hostile adult zombies that attack everything besides other zombies and cleansers.
 - Grunt
 - Soldier
 - ArmoredSoldier
@@ -90,7 +90,7 @@ Hostile zombies that attack everything besides other zombies and cleansers.
 - General
 
 ## Zombies
-Hostile zombies that attack everything besides other zombies and cleansers.
+Hostile adult zombies that attack everything besides other zombies and cleansers.
 - BasicAggro
 - BasicAggroGroup
 - BasicAggroAlpha
@@ -100,7 +100,7 @@ Hostile zombies that attack everything besides other zombies and cleansers.
 - FieldResearcher
 
 ## ZombiesClimbers
-Hostile zombies that attack everything besides other zombies and cleansers.
+Hostile baby zombies that can climb walls like spiders and attack everything besides other zombies and cleansers.
 - Crawler
 - Crawler1
 - Crawler2
