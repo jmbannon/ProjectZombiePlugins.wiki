@@ -1,4 +1,3 @@
-# MythicMobs List
 There are two main categories of MythicMobs that we use: actual MythicMobs and Spawners. Spawners are invisible ArmorStand mobs with skills to summon actual mobs to manage [spawning conditions](http://www.mythicmobs.net/manual/doku.php/conditions/start).
 
 - [Mobs](#mobs)
