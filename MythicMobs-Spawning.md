@@ -1,5 +1,3 @@
-# Overview
-
 This file documents all WorldGuard regions that spawn MythicMobs, and categorizes clusters of regions that associate with a certain landmark of the map.
 
 - [Spawning Areas](#spawning-areas)
