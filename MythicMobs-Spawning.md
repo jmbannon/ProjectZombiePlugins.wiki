@@ -62,6 +62,14 @@ Where
       - i.e. city1__city_base_hotels__hilton2_1, city1__city_base_hotels__hilton2_2 to represent two spawn points in the Hilton Hotel, 2nd floor.
 
 # Spawn Areas/Points 
+All entries are in the form of
+```
+- Spawn Area ID
+  - WorldGuard region name
+    - Spawn point name
+      - Spawner name (invisible ArmorStand mob name)
+```
+
 
 ## North Pass
   Region names are ordered by most difficult, descending.
