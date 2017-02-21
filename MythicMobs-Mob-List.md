@@ -16,13 +16,13 @@ There are two main categories of MythicMobs that we use: actual MythicMobs and S
 - [Spawners](#spawners)
 
 # Mobs
+Each section represents a faction of mobs.
 ## AnimalsBears
+Bears attack every other faction besides bears.
 - AlphaBear
 - MotherBear
 - AdultBear
 - BabyBear
-- RadiationAdultBear
-- RadiationBabyBear
 
 ## AnimalsPrey
 - MotherRabbit
@@ -35,14 +35,32 @@ There are two main categories of MythicMobs that we use: actual MythicMobs and S
 - AdultWolf
 - BabyWolf
 
+## AnimalsRadiated
+- RadiatedAdultBear
+- RadiatedBabyBear
+
 ## HumanPrey
 - HopelessCitizen
 
-## MobsMetro
+## UndergroundSpiders
+- BasicSpider
+- PoisonSpider
 
-## MobsMilitary
+## UndergroundEnderman
+- Peaker
+- SoulEater
+
+## UndergroundRats
+- Rat
+
+## UndergroundRatsNeutral
+- NeutralRat
+
+## MilitaryCleansers
 - CleanserBroken
 - Cleanser
+
+## MilitaryZombies
 - Grunt
 - Soldier
 - ArmoredSoldier
@@ -50,7 +68,7 @@ There are two main categories of MythicMobs that we use: actual MythicMobs and S
 - Commander
 - General
 
-## ZombiesAggro
+## Zombies
 - BasicAggro
 - BasicAggroGroup
 - BasicAggroAlpha
@@ -59,13 +77,13 @@ There are two main categories of MythicMobs that we use: actual MythicMobs and S
 - Scientist
 - FieldResearcher
 
-## ZombiesAggroClimbers
+## ZombiesClimbers
 - Crawler
 - Crawler1
 - Crawler2
 - Predator
 
-## ZombiesAggroStray
+## ZombiesStray
 - StrayAggro
 - StrayDefender
 - StrayLeader
