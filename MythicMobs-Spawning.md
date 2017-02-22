@@ -64,7 +64,7 @@ All entries are in the form of
 ```
 - Spawn Area ID
   - WorldGuard region name
-    - Spawn point name (exclude the    <n*>__<region_name>__    portion)
+    - Spawn point name (exclude the `<n*>__<region_name>__` portion. If the spawner name only contains `<n*>__region_name>` then denote it with `<>`)
       - Spawner name (invisible ArmorStand mob name)
 ```
 
@@ -74,43 +74,43 @@ All entries are in the form of
 
 - NP0
   - remote_northpass_gas
-    - np0__remote_northpass_gas__store
-    - np0__remote_northpass_gas__garage
+    - store
+    - garage
   - remote_northpass_lodge
-    - np0__remote_northpass_lodge__downstairs_lobby
-    - np0__remote_northpass_lodge__upstairs_lobby
-    - np0__remote_northpass_lodge__1
-    - np0__remote_northpass_lodge__2
-    - np0__remote_northpass_lodge__3
-    - np0__remote_northpass_lodge__4
-    - np0__remote_northpass_lodge__5
-    - np0__remote_northpass_lodge__6
-    - np0__remote_northpass_lodge__7
-    - np0__remote_northpass_lodge__8
-    - np0__remote_northpass_lodge__9
+    - downstairs_lobby
+    - upstairs_lobby
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
   - remote_northpass_church
-    - np0__remote_northpass_church__entrance
-    - np0__remote_northpass_church__podium
+    - entrance
+    - podium
   - remote_northpass_riverhouse
   - remote_dam
   - remote_dam_walk
 - NP1
   - remote_northpass_cabin1
-    - np0__remote_northpass_cabin1
+    - <>
   - remote_northpass_cabin2
-    - np0__remote_northpass_cabin2
+    - <>
   - remote_northpass_cabin3
-    - np0__remote_northpass_cabin3
+    - <>
   - remote_northpass_cabin4
-    - np0__remote_northpass_cabin4
+    - <>
   - remote_northpass_cabin5
-    - np0__remote_northpass_cabin5
+    - <>
   - remote_northpass_cabin6
-    - np0__remote_northpass_cabin6
+    - <>
   - remote_northpass_cabin7
-    - np0__remote_northpass_cabin7
+    - <>
   - remote_northpass_cabin8
-    - np0__remote_northpass_cabin8
+    - <>
   - remote_northpass_house1
   - remote_northpass_house2
   - remote_northpass_house3
