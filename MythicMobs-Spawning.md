@@ -63,7 +63,7 @@ Where
 
 ## Required Commands
 Lists all the commands required to add a spawn point.
-```
+```xml
 /mm s create <spawner_name> BasicAggro                     # Creates the MM spawn point and sets the mob type to BasicAggro. 
 /mm s set <spawner_name> activationrange <range0>          # Range players must be in for the mob spawner to activate.
 /mm s addcondition <spawner_name> playernotwithin <range1> # Range players must be away from the spawner for for it to activate. Should ALWAYS be less than range0 by at least 10.
@@ -71,7 +71,7 @@ Lists all the commands required to add a spawn point.
 
 # Spawn Areas/Points 
 All entries are in the form of
-```
+```xml
 - Spawn Area ID <n*>
   - WorldGuard region name <region name>
     - Spawn point description <descriptor> (If the spawner name does not have a <descriptor> denote this value with `<>`)
