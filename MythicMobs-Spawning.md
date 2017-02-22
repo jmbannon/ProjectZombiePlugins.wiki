@@ -37,15 +37,17 @@ This is the most unique spawn area of them all. Remote represents all regions th
 
 # Adding Spawn Points
 
-For every spawn point you add, you must add it to this wiki under the region name it belongs to.
+For every spawn point you add, you must add it to this wiki under the region name it belongs to and execute the required commands.
 
 ## Naming Convention
 All spawn point names should be in the form of
 ```xml
-<n*>__<region_name>__<descriptor>
+<spawner_name> = <n*>__<region_name>__<descriptor>
 ```
 Where
-- **n*** 
+- **spawner_name**
+  - The name of the MythicMobs spawn point (which needs to follow the format!)
+- **n***
   - Spawn area ID of the spawn point.
 - **region_name**
   - Name of the region the spawn point resides in. If there are overlapping regions, choose the most suiting region for the spawner i.e. choose city_mall over city_base
@@ -58,6 +60,14 @@ Where
     - If there are multiple spawn points in the same region or skyscraper, append a unique number at the end of the descriptor.
       - i.e. city1__city_base_hotels__hilton1 to represent a spawn point in the Hilton Hotel, 1st floor.
       - i.e. city1__city_base_hotels__hilton2_1, city1__city_base_hotels__hilton2_2 to represent two spawn points in the Hilton Hotel, 2nd floor.
+
+## Required Commands
+Lists all the commands required to add a spawn point.
+```
+/mm s create <spawner_name> BasicAggro                     # Creates the MM spawn point and sets the mob type to BasicAggro. 
+/mm s set <spawner_name> activationrange <range0>          # Range players must be in for the mob spawner to activate.
+/mm s addcondition <spawner_name> playernotwithin <range1> # Range players must be away from the spawner for for it to activate. Should ALWAYS be less than range0 by at least 10.
+```
 
 # Spawn Areas/Points 
 All entries are in the form of
