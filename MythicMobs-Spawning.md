@@ -64,7 +64,7 @@ All entries are in the form of
 ```
 - Spawn Area ID
   - WorldGuard region name
-    - Spawn point name
+    - Spawn point name (exclude the    <n*>__<region_name>__    portion)
       - Spawner name (invisible ArmorStand mob name)
 ```
 
@@ -74,21 +74,23 @@ All entries are in the form of
 
 - NP0
   - remote_northpass_gas
-      - np0__remote_northpass_gas__store
-      - np0__remote_northpass_gas__garage
+    - np0__remote_northpass_gas__store
+    - np0__remote_northpass_gas__garage
   - remote_northpass_lodge
-      - np0__remote_northpass_lodge__downstairs_lobby
-      - np0__remote_northpass_lodge__upstairs_lobby
-      - np0__remote_northpass_lodge__1
-      - np0__remote_northpass_lodge__2
-      - np0__remote_northpass_lodge__3
-      - np0__remote_northpass_lodge__4
-      - np0__remote_northpass_lodge__5
-      - np0__remote_northpass_lodge__6
-      - np0__remote_northpass_lodge__7
-      - np0__remote_northpass_lodge__8
-      - np0__remote_northpass_lodge__9
+    - np0__remote_northpass_lodge__downstairs_lobby
+    - np0__remote_northpass_lodge__upstairs_lobby
+    - np0__remote_northpass_lodge__1
+    - np0__remote_northpass_lodge__2
+    - np0__remote_northpass_lodge__3
+    - np0__remote_northpass_lodge__4
+    - np0__remote_northpass_lodge__5
+    - np0__remote_northpass_lodge__6
+    - np0__remote_northpass_lodge__7
+    - np0__remote_northpass_lodge__8
+    - np0__remote_northpass_lodge__9
   - remote_northpass_church
+    - np0__remote_northpass_church__entrance
+    - np0__remote_northpass_church__podium
   - remote_northpass_riverhouse
   - remote_dam
   - remote_dam_walk
