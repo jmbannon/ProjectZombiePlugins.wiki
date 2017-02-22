@@ -62,9 +62,9 @@ Where
 # Spawn Areas/Points 
 All entries are in the form of
 ```
-- Spawn Area ID **<n*>**
-  - WorldGuard region name **<region name>**
-    - Spawn point description **<descriptor>** (If the spawner name does not have a **<descriptor>** denote this value with `<>`)
+- Spawn Area ID <n*>
+  - WorldGuard region name <region name>
+    - Spawn point description <descriptor> (If the spawner name does not have a <descriptor> denote this value with `<>`)
       - Spawner name (invisible ArmorStand mob name)
 ```
 
