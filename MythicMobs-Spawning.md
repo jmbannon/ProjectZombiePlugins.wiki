@@ -74,8 +74,8 @@ All entries are in the form of
 
 - NP0
   - remote_northpass_gas
-      - np0__remote_northpass_gas__1
-      - np0__remote_northpass_gas__2
+      - np0__remote_northpass_gas__store
+      - np0__remote_northpass_gas__garage
   - remote_northpass_lodge
       - np0__remote_northpass_lodge__downstairs_lobby
       - np0__remote_northpass_lodge__upstairs_lobby
