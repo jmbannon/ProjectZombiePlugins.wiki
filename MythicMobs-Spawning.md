@@ -82,7 +82,7 @@ When setting ranges it's highly recommended to think through the following playe
 All entries are in the form of
 ```xml
 - Spawn Area ID <n*>
-  - WorldGuard region name <region name>
+  - WorldGuard region name <region_name>
     - Spawn point description <descriptor> (If the spawner name does not have a <descriptor> denote this value with `<>`)
       - Spawner name (invisible ArmorStand mob name)
 ```
