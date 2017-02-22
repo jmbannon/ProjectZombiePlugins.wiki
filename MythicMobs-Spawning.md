@@ -75,15 +75,44 @@ All entries are in the form of
 - NP0
   - remote_northpass_gas
       - np0__remote_northpass_gas__1
+      - np0__remote_northpass_gas__2
   - remote_northpass_lodge
+      - np0__remote_northpass_lodge__downstairs_lobby
+      - np0__remote_northpass_lodge__upstairs_lobby
+      - np0__remote_northpass_lodge__1
+      - np0__remote_northpass_lodge__2
+      - np0__remote_northpass_lodge__3
+      - np0__remote_northpass_lodge__4
+      - np0__remote_northpass_lodge__5
+      - np0__remote_northpass_lodge__6
+      - np0__remote_northpass_lodge__7
+      - np0__remote_northpass_lodge__8
+      - np0__remote_northpass_lodge__9
   - remote_northpass_church
   - remote_northpass_riverhouse
   - remote_dam
   - remote_dam_walk
 - NP1
-  - remote_northpass_cabin1 (near N0)
-  - remote_northpass_cabin2..8
-  - remote_northpass_house1..4
+  - remote_northpass_cabin1
+    - np0__remote_northpass_cabin1
+  - remote_northpass_cabin2
+    - np0__remote_northpass_cabin2
+  - remote_northpass_cabin3
+    - np0__remote_northpass_cabin3
+  - remote_northpass_cabin4
+    - np0__remote_northpass_cabin4
+  - remote_northpass_cabin5
+    - np0__remote_northpass_cabin5
+  - remote_northpass_cabin6
+    - np0__remote_northpass_cabin6
+  - remote_northpass_cabin7
+    - np0__remote_northpass_cabin7
+  - remote_northpass_cabin8
+    - np0__remote_northpass_cabin8
+  - remote_northpass_house1
+  - remote_northpass_house2
+  - remote_northpass_house3
+  - remote_northpass_house4
 
 ## University
 Entries are ordered by most difficult, descending.
