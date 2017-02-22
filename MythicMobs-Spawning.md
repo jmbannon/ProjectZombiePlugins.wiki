@@ -92,8 +92,21 @@ All entries are in the form of
     - entrance
     - podium
   - remote_northpass_riverhouse
+    - downstairs
+    - upstairs
+    - upstairs_deck
   - remote_dam
+    - ground_entrance
+    - east_generator
+    - west_generator
+    - main_hallway
+    - security_room
+    - kitchen
+    - stairwell
   - remote_dam_walk
+    - east
+    - middle
+    - west
 - NP1
   - remote_northpass_cabin1
     - <>
