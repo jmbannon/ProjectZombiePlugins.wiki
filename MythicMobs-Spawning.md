@@ -66,7 +66,7 @@ Lists all the commands required to add a spawn point.
 ```xml
 /mm s create <spawner_name> BasicAggro                     # Creates the MM spawn point and sets the mob type to BasicAggro. 
 /mm s set <spawner_name> activationrange <range0>          # Range players must be in for the mob spawner to activate.
-/mm s addcondition <spawner_name> playernotwithin <range1> # Range players must be away from the spawner for for it to activate. <range1> should ALWAYS be LESS than <range0> by at least 15.
+/mm s addcondition <spawner_name> playernotwithin <range1> # Range players must be away from the mob spawner for it to activate. <range1> should ALWAYS be LESS than <range0> by at least 15.
 ```
 
 Before setting any ranges, you can check the distance between you and all nearby spawn points with the following command:
